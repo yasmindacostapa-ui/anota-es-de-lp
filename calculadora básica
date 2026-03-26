@@ -1,0 +1,18 @@
+num1 = float(input("Número: "))
+num2 = float(input("Número: "))
+operações = input("Escolha (+, -, *, /): ") 
+
+if operações == "+":
+  print(num1 + num2)
+
+elif operações == "-":
+  print(num1 - num2)
+
+elif operações == "*":
+  print(num1 * num2)
+
+elif operações == "/":
+  print(num1 / num2)
+
+else:
+  print("Operção inválida")
