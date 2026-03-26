@@ -1,0 +1,16 @@
+senha_correta = "2205"
+tentativas = 3
+
+while tentativas > 0:
+    senha = input("Digite sua senha: ")
+
+    if senha == senha_correta:
+        print("Acesso liberado")
+        break
+    else:
+        tentativas -= 1
+        print("Senha incorreta")
+        print(f"Tentativas restantes: {tentativas}")
+
+if tentativas == 0:
+    print("Acesso bloqueado")
